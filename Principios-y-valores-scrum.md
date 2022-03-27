@@ -1,4 +1,4 @@
-**Resumen de contenidos**
+# **Resumen de contenidos**
 **No superar [300 palabras]**
 
 **Medición y estimación ágil**
@@ -96,7 +96,7 @@ Se analizan los métodos de trabajo empleados por el equipo.
 **Utiliza alguna heramienta que te permita definir un gráfico con diseño conceptual draw.io, umlet, Sube la imagen al repositorio y enlazala en la wiki**
 
 **Preguntas de comprensión**
- > * **¿Qué criterios existen para estimar una tarea siguiendo la estimación de póquer?**
+**> *  ¿Qué criterios existen para estimar una tarea siguiendo la estimación de póquer?**
 La estimación Póquer se utiliza para planificar el sprint. Cada miembro del equipo dispone de un juego de cartas, el mas usado suele ser el que tiene números en sucesión de Fibonacci. cada miembro del equipo muestra una carta para estimar la duración de la tarea, una vez mostradas las cartas existen distintas alternativas como seleccionar la media de las estimaciones, la mas optimista o la mas conservadora. En el caso que exista mucha dispersión entre alguna de las cartas mostradas se puede preguntar a los miembro del equipo en que se han basado para tomar esa decisión y una vez explicados volver a estimar la duración todos los miembros del equipo. En algunas ocasiones las estimaciones mostradas por el equipo pueden ser muy elevadas e incluso aparecer algún símbolo de infinito, en este caso seria conveniente pedir al product owner que simplifique la tarea en en tareas más pequeñas y volver a valorarlas
 
 *** > ¿ Que significa que la línea de avance este por arriba o por abajo de la diagonal de un gráfico burn down?**
