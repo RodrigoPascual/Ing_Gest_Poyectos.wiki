@@ -1,13 +1,9 @@
-**Resumen de contenidos**
-**No superar 300 palabras**
+**# **Resumen de contenidos****
 
-**Glosario de términos**
-**De 8 a 15 términos**
+**# **Glosario de términos****
 
-**Diagrama conceptual**
-**Utiliza alguna heramienta que te permita definir un gráfico con diseño conceptual draw.io, umlet, Sube la imagen al repositorio y enlazala en la wiki**
+**# **Diagrama conceptual****
 
-**Preguntas de comprensión**
-**Añade 1 a 5 preguntas de texto abierto**
+**# **Preguntas de comprensión****
 
-**Enlaces de interés de la página Agile Alliance**
+**# **Enlaces de interés de la página Agile Alliance****
