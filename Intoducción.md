@@ -1,4 +1,4 @@
-# **Resumen de contenidos **
+# Resumen de contenidos 
 
 
 
@@ -6,7 +6,7 @@
 
 
 
-# **Glosario de términos  **
+# Glosario de términos  
 
 -Modelos de gestión predictiva: disciplina que trata de la planificación, organización, seguimiento y control de los aspectos de un proyecto para alcanzar los objetivos del mismo de forma segura y satisfaciendo las especificaciones definidas de plazo y coste.
 
@@ -35,19 +35,19 @@
 
 
 
-# **Diagrama conceptual **
+# Diagrama conceptual 
 
 
 
 
 
 
-# **Preguntas de comprensión **
+# Preguntas de comprensión 
 
 
 
 
-# **Enlaces de interés de la página Agile Alliance**
+# Enlaces de interés de la página Agile Alliance
 
 
 
