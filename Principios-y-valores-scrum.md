@@ -1,5 +1,4 @@
 # **Resumen de contenidos**
-**No superar [300 palabras]**
 
 **Medición y estimación ágil**
 
@@ -115,4 +114,4 @@ La función del Scrum Master es que la metodología scrum funcione, para ello te
 > * **¿ Que son los puntos de historia?**
 Los puntos de historia es una unidad relativa que ayuda a estimar la duración de una tarea comparándola con una tarea ya conocida. Los puntos de historia son diferentes para cada equipo de Scrum , ya que cada equipo determina una tarea referencia con la que se compararan las demás tareas y dependiendo de la dificultad y de la complejidad de la nueva tarea respecto a la tarea referencia se determinan los puntos de historia necesarios. Los puntos de historia sirven para dimensionar la estimación de una tarea y conocer la dificultad que supone dicha tarea para cada miembro del equipo , ya que dependiendo de los conocimientos y experiencia de cada miembro del equipo cada tarea les resultara mas o menos fácil.
 
-**Enlaces de interés de la página Agile Alliance**
+# **Enlaces de interés de la página Agile Alliance**
