@@ -44,6 +44,18 @@
 
 # Preguntas de comprensión 
 
+**1)¿Cuándo se considera un proyecto exitoso?** 
+> Un proyecto se considera exitoso cuando este se termina en la fecha acordada, sin exceder el coste y con todas las funcionalidades del plan inicial. Por muy ordinaria que pueda sonar esta definición, hay veces que se trabaja en industrias donde se caracterizan por su constante y rápida evolución y podemos encontrarnos que tiene muchos inconvenientes.
+> Cabe destacar que esta definición de un proyecto exitoso sirve en un entorno estable, con productos que son resultado de una atención a procesos y protocolos.
+**2)¿Qué es el manifiesto Ágil?**
+> Este es un documento que reúne en 12 principios y 4 postulados en los que se basan los métodos ágiles. Dichos postulados determinan una mayor importancia a los individuos y su interacción, la colaboración con el cliente y la respuesta al cambio restándole importancia a los procesos y herramientas, el exceso de documentación, la negociación y el seguir un plan.
+**3)¿Qué características tiene el método Scrum?**
+> Es un modelo de desarrollo ágil que utiliza equipos autónomos y autogestionados que comparten su conocimiento de forma abierta, está caracterizado por que lleva a cabo un desarrollo incremental mediante hitos en los que se pueden solapar diferentes fases de desarrollo del proceso.
+**4)¿Qué diferencia la ingeniería concurrente y la agilidad?** 
+> La gestión evolutiva puede llevarse a cabo bien por procesos (ingeniería concurrente) o bien con producción basada en personas (agilidad).
+> Su diferencia se encuentra en que la ingeniería concurrente está basada en los procesos, es decir que el resultado depende en gran parte de las herramientas y procesos llevados a cabo. Por otra parte, la agilidad se centra en otros factores como pueden ser el conocimiento, el talento o la propia motivación de una persona.
+**5)¿En qué se diferencia la gestión predictiva y la gestión evolutiva?**
+> Ambos son modelos de gestión, pero por una parte, la gestión predictiva se centra en garantizar el cumplimiento de agendas y presupuestos. Por otra parte, la gestión evolutiva tiene como objetivo entregar lo antes posible un producto mínimo viable, e incrementar su valor de forma continua.
 
 
 
