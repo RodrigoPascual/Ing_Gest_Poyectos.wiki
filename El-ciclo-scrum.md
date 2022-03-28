@@ -41,12 +41,19 @@ Se realizará una **medición** del trabajo pendiente por realizar, no del reali
 
 # **Preguntas de comprensión**
 1.	**¿Qué representa la metáfora de la “gallina y el cerdo” en el desarrollo de un proyecto?**
+
 Representa una similitud frente a la distribución para la realización de las tareas por los diferentes componentes del grupo. Dicha historia trata sobre una gallina que sugiere a un cerdo crear un restaurante llamado “Huevos con jamón”, a lo que el cerdo responde que no cree que sea una buena idea pues su posición es bastante comprometida (el jamón se obtiene sacrificando a animales como él), mientras que la gallina simplemente está implicada (poner huevos forma parte de su vida). Así, en el proyecto real también aparecen estos dos papeles: comprometidos si intervienen de forma directa en el proyecto, e implicados si intervienen en ciertas cuestiones relacionadas.
+
 2.	**¿Por qué es necesaria la pila de producto?**
+
 Este artefacto representa la continua posibilidad de supervisión y mejora de todo el proyecto, ajustándose a la voluntad de los clientes e interesados. Esta accesibilidad hace que, debido a la información que proporciona, se puedan priorizar las diferentes tareas a gusto del cliente, pues básicamente representa sus requisitos. Si este artefacto no se llevase a cabo, el resultado sería un proyecto probablemente bien realizado en cuanto a la técnica pero que no se ajustaría en gran parte a la voluntad e idea de negocio del usuario.
+
 3.	**¿Por qué son necesarias tantas reuniones en el desarrollo del proyecto?**
+
 Es necesario seguir un conjunto de pautas a la hora de ir realizando los distintos Sprint que componen el proyecto. La finalidad es lograr identificar los diferentes objetivos y conseguir un producto final mucho más revisado y adecuado a la voluntad del cliente. Inicialmente se lleva a cabo una **reunión de planificación del sprint** (que marca el inicio de cada sprint), y posteriormente, se realizan **scrums diarios**. En ellos se analiza el trabajo para ver si evoluciona adecuadamente o si hay algún problema en él. A continuación, hay dos revisiones una vez se termina el sprint: la **revisión del sprint** es de carácter informal y dura uno o dos horas. Se basa en analizar el incremento y recoger sugerencias en cuanto a la trayectoria y ritmo del sprint (se centra en lo que se está construyendo). La **retrospectiva del sprint**, por último, es la reunión que se produce al finalizar dicho sprint con el objetivo de estudiarlo para conseguir mejoras en futuros proyectos (se centra en cómo se está construyendo). Todos estos procesos son necesarios para garantizar el éxito del sprint.
+
 4.	**¿Cómo se mide el trabajo de un proyecto, así como el tiempo empleado en su realización?**
+
 En la realización de estos proyectos el tiempo de trabajo no son minutos o jornadas, sino que se emplea una “unidad de medida” diferente. Se trata de marcar una medición que planifique la duración de cada sprint de forma realista: los **puntos de historia**. Esto tiene la peculiaridad de que no mide el trabajo realizado, sino el que queda por hacer, debido a que suelen surgir imprevistos que harían que el tiempo estimado inicialmente no fuera el correcto. Los puntos de historia no se paran a estimar la cantidad de trabajo que debe realizar una persona por unidad de tiempo, sino que utiliza una organización en cuanto al tamaño relativo de las tareas mediante una métrica de trabajo. Estos puntos dimensionan las tareas y permiten clasificarlas según su especialidad. Esta unidad de tiempo también permite medir la velocidad de trabajo de un equipo de la forma “la velocidad del equipo es de x puntos por semana”.
 
 
