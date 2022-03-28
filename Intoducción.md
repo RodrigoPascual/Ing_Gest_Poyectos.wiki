@@ -40,7 +40,7 @@
 
 ![esq soft](https://user-images.githubusercontent.com/101205996/160390294-fb15c543-78f1-414f-8a17-95534a7ac66c.svg)
 
-Mapa de ideas principales
+# Mapa de ideas principales
 ![Esquema software Cap  1](https://user-images.githubusercontent.com/101205894/160390452-bc3f752f-2746-4265-8a29-9e175dae4f0e.svg)
 
 
