@@ -58,3 +58,32 @@ En la realización de estos proyectos el tiempo de trabajo no son minutos o jorn
 
 
 # **Enlaces de interés de la página Agile Alliance**
+
+La guía de Scrum Master para la colaboración: Mapeo del panorama || Adrienn Raczi
+TIPO: recursos
+https://www.agilealliance.org/resources/books/the-scrum-masters-guide-to-collaboration-mapping-the-landscape/
+
+Maestro Scrum || Kent McDonald
+CATEGORIA: proceso
+TIPO: Glosario
+https://www.agilealliance.org/glossary/scrum-master/#q=~(infinite~false~filters~(postType ~
+('página'post~'aa_book~'aa_event_session~'aa_experience_report~'aa_glossary~'aa_research_paper~'aa_video)etiquetas
+('scrum*20maestro))término de búsqueda'clasificarfalsosortDirection~'ascpágina1)
+
+El caos de la comunicación frente a los campeones de la comunicación || Paul Ashun
+CATEGORIA: Proceso, Personas
+https://www.agilealliance.org/communication-chaos-vs-communication-champions/
+
+Daily Scrum: ¿Es una pérdida de tiempo? || Mark Levison
+CATEGORÍA: Colaboración
+https://www.agilealliance.org/daily-scrum-is-it-a-waste-of-time/
+
+Múltiples roles: Scrum Master como miembro del equipo || Mark Rajpal
+CATEGORÍA: Recursos
+TIPO: Informe de experiencia
+https://www.agilealliance.org/resources/experience-reports/multiple-roles-scrum-master-as-a-team-member/
+
+¿Cómo puede saber si sus Scrum Masters son efectivos? || Rebecca Wirfs-Brock
+CATEGORIA: Personas
+https://www.agilealliance.org/?s=scrum+master#q=~(infinite~false~filters~(postType~(~)~categories ~
+())término de búsqueda'el 20ciclo 20scrumclasificarfalsosortDirection~'ascpágina2)
