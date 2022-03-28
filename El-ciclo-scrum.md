@@ -37,6 +37,7 @@ Se realizará una **medición** del trabajo pendiente por realizar, no del reali
 
 
 # **Diagrama conceptual**
+![html el ciclo srum](https://user-images.githubusercontent.com/101206011/160357239-07c95dbb-03bc-4f4f-abcc-0cc7b7139035.jpg)
 
 # **Preguntas de comprensión**
 1.	**¿Qué representa la metáfora de la “gallina y el cerdo” en el desarrollo de un proyecto?**
