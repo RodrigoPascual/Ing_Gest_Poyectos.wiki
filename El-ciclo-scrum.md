@@ -1,9 +1,9 @@
 # **Resumen de contenidos**
 
-**# Glosario de términos**
+# **Glosario de términos**
 
-**#  Diagrama conceptual**
+#**  Diagrama conceptual**
 
-**# Preguntas de comprensión**
+#** Preguntas de comprensión**
 
-**# Enlaces de interés de la página Agile Alliance**
+#** Enlaces de interés de la página Agile Alliance**
