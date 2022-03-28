@@ -39,5 +39,17 @@ Se realizará una **medición** del trabajo pendiente por realizar, no del reali
 # **Diagrama conceptual**
 
 # **Preguntas de comprensión**
+1.	**¿Qué representa la metáfora de la “gallina y el cerdo” en el desarrollo de un proyecto?**
+Representa una similitud frente a la distribución para la realización de las tareas por los diferentes componentes del grupo. Dicha historia trata sobre una gallina que sugiere a un cerdo crear un restaurante llamado “Huevos con jamón”, a lo que el cerdo responde que no cree que sea una buena idea pues su posición es bastante comprometida (el jamón se obtiene sacrificando a animales como él), mientras que la gallina simplemente está implicada (poner huevos forma parte de su vida). Así, en el proyecto real también aparecen estos dos papeles: comprometidos si intervienen de forma directa en el proyecto, e implicados si intervienen en ciertas cuestiones relacionadas.
+2.	**¿Por qué es necesaria la pila de producto?**
+Este artefacto representa la continua posibilidad de supervisión y mejora de todo el proyecto, ajustándose a la voluntad de los clientes e interesados. Esta accesibilidad hace que, debido a la información que proporciona, se puedan priorizar las diferentes tareas a gusto del cliente, pues básicamente representa sus requisitos. Si este artefacto no se llevase a cabo, el resultado sería un proyecto probablemente bien realizado en cuanto a la técnica pero que no se ajustaría en gran parte a la voluntad e idea de negocio del usuario.
+3.	**¿Por qué son necesarias tantas reuniones en el desarrollo del proyecto?**
+Reunión de planificación del sprint
+Scrum diario
+Revisión del sprint
+Retrospectiva del sprint
+4.	**¿Cómo se mide el trabajo de un proyecto, así como el tiempo empleado en su realización?**
+
+
 
 # **Enlaces de interés de la página Agile Alliance**
