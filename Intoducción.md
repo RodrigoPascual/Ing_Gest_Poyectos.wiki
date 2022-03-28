@@ -37,6 +37,7 @@
 
 # Diagrama conceptual 
 
+![esq soft](https://user-images.githubusercontent.com/101205996/160390294-fb15c543-78f1-414f-8a17-95534a7ac66c.svg)
 
 
 
