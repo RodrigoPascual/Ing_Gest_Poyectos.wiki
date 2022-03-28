@@ -1,4 +1,4 @@
-**# Resumen de contenidos**
+# **Resumen de contenidos**
 
 **# Glosario de términos**
 
