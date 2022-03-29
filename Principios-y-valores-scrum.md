@@ -12,7 +12,7 @@ El tiempo ideal es el tiempo de trabajo en condiciones ideales. Por lo tanto, a 
 
 Se dividen en función de si estan detrás de las prácticas ágiles (principios) o de la cultura (valores).
 
-**Principios:**
+_Principios:_
 
 > * Entrega de valor.
 > * Mejora continua.
@@ -23,7 +23,7 @@ Se dividen en función de si estan detrás de las prácticas ágiles (principios
 > * Cadencia y sincronización global.
 > * Personas sobre procesos.
 
-**Valores:**
+_Valores:_
 
 > * Asertividad.
 > * Valoración del talento.
@@ -34,15 +34,15 @@ Se dividen en función de si estan detrás de las prácticas ágiles (principios
 
 **Personas y sus roles**
 
-**Propietario del producto**
+_Propietario del producto_
 
 Responsable  de la pila, de la entrega temprana y continua de valor y de  representar al cliente.
 
-**Desarrolladores**
+_Desarrolladores_
 
 Responsable de producir un incremento para el cliente con cada iteración, mantener un ritmo sostenible de trabajo y mejorar sus resultados y métodos.
 
-**Scrum master**
+_Scrum master_
 
 Garantiza que el marco scrum funcione, moderando las reuniones diarias y solucionando los impedimentos. Practico en equipos novatos y en grandes organizaciones.
 
@@ -50,37 +50,37 @@ Garantiza que el marco scrum funcione, moderando las reuniones diarias y solucio
 
 Los artefactos facilitan el desarrollo de los principios ágiles y son:
 
-**Pila del producto**
+_Pila del producto_
 
 permite asumir la variabilidad del entorno de negocio. Hace posible el principio de desarrollo iterativo. El propietario y el equipo comparten la visión del producto
 
-**Pila del sprint**
+Pila del sprint_
 
 Es el artefacto que delimita el trabajo de un incremento. Es una herramienta de comunicación interna
 
-**Incremento**
+_Incremento_
 
 La presentación de una parte del producto terminada
 
 **Eventos**
 
-**Sprint**
+_Sprint_
 
 Mejora continua Ritmo de trabajo sostenible Cadencia y sincronización global
 
-**Reunión de planificación del sprint**
+_Reunión de planificación del sprint_
 
 Equipo y product owner colaboran de forma directa
 
-**Scrum diario**
+_Scrum diario_
 
 En esta reunión el equipo se ubica
 
-**Revisión del sprint**
+_Revisión del sprint_
 
 El equipo vuelve a colaborar directamente con el propietario.
 
-**Retrospectiva del sprint**
+_Retrospectiva del sprint_
 
 Se analizan los métodos de trabajo empleados por el equipo.
 
