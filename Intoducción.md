@@ -67,6 +67,19 @@
 
 # Enlaces de interés de la página Agile Alliance
 
+1.	Errores de adopción ágil que debe evitar (recursos): https://www.agilealliance.org/resources/books/agile-adoption-mistakes-must-avoid/ 
+2.	El rol cambiante del coach ágil (RECURSOS): https://www.agilealliance.org/resources/experience-reports/the-changing-role-of-the-agile-coach/ 
+3.	Una lista de verificación de vuelo de Scrum por Donald "Mark" Haynes : https://www.agilealliance.org/a-scrum-flight-checklist/ 
+4.	Bienvenido a Agile Essentials, agile Essentials está diseñado para ponerlo al día sobre los conceptos y principios de Agile con artículos, videos, términos del glosario y más: https://www.agilealliance.org/agile-essentials/ 
+5.	Se trata de agilidad: presentamos el análisis de cartera para la ideación de productos (recursos): https://www.agilealliance.org/resources/experience-reports/its-all-about-agility-introducing-portfolio-analysis-for-product-ideation/ 
+
+
+
+
+
+
+
+
 
 
 
