@@ -10,7 +10,9 @@ El tiempo ideal es el tiempo de trabajo en condiciones ideales. Por lo tanto, a 
 
 **Principios y valores scrum**
 
-Principios:
+Se dividen en función de si estan detrás de las prácticas ágiles (principios) o de la cultura (valores).
+
+**Principios:**
 
 > * Entrega de valor.
 > * Mejora continua.
@@ -30,25 +32,31 @@ Principios:
 > * Estructura des jerarquizada.
 > * Propósito común.
 
+**Personas y sus roles**
+
+**Propietario del producto**
+
+Responsable  de la pila, de la entrega temprana y continua de valor y de  representar al cliente.
+
 **Desarrolladores**
 
-Responsable de producir un incremento para el cliente con cada iteración.
+Responsable de producir un incremento para el cliente con cada iteración, mantener un ritmo sostenible de trabajo y mejorar sus resultados y métodos.
 
 **Scrum master**
 
-Garantiza que el marco scrum funcione
+Garantiza que el marco scrum funcione, moderando las reuniones diarias y solucionando los impedimentos. Practico en equipos novatos y en grandes organizaciones.
 
 **Artefactos**
 
-Los artefactos facilitan el desarrollo de los principios ágiles
+Los artefactos facilitan el desarrollo de los principios ágiles y son:
 
 **Pila del producto**
 
-permite asumir la variabilidad del entorno de negocio Hace posible el principio de desarrollo iterativo El propietario y el equipo comparten la visión del producto
+permite asumir la variabilidad del entorno de negocio. Hace posible el principio de desarrollo iterativo. El propietario y el equipo comparten la visión del producto
 
 **Pila del sprint**
 
-Es el artefacto que delimita el trabajo de un incremento Es una herramienta de comunicación interna
+Es el artefacto que delimita el trabajo de un incremento. Es una herramienta de comunicación interna
 
 **Incremento**
 
