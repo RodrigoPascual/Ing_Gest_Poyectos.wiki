@@ -140,3 +140,15 @@ La función del Scrum Master es que la metodología scrum funcione, para ello te
 Los puntos de historia es una unidad relativa que ayuda a estimar la duración de una tarea comparándola con una tarea ya conocida. Los puntos de historia son diferentes para cada equipo de Scrum , ya que cada equipo determina una tarea referencia con la que se compararan las demás tareas y dependiendo de la dificultad y de la complejidad de la nueva tarea respecto a la tarea referencia se determinan los puntos de historia necesarios. Los puntos de historia sirven para dimensionar la estimación de una tarea y conocer la dificultad que supone dicha tarea para cada miembro del equipo , ya que dependiendo de los conocimientos y experiencia de cada miembro del equipo cada tarea les resultara mas o menos fácil.
 
 # **Enlaces de interés de la página Agile Alliance**
+
+**Daily meeting (Kent McDonald)**: https://www.agilealliance.org/glossary/daily-meeting/#q=~(infinite~false~filters~(postType~(~'page~'post~'aa_book~'aa_event_session~'aa_experience_report~'aa_glossary~'aa_research_paper~'aa_video)~tags~(~'daily*20meeting))~searchTerm~'~sort~false~sortDirection~'asc~page~1)
+
+**Scrum master (Kent McDonald)**: https://www.agilealliance.org/glossary/scrum-master/#q=~(infinite~false~filters~(postType~(~'page~'post~'aa_book~'aa_event_session~'aa_experience_report~'aa_glossary~'aa_research_paper~'aa_video)~tags~(~'scrum*20master))~searchTerm~'~sort~false~sortDirection~'asc~page~1)
+
+**How Do We Know if a Scrum Master is “Good Enough” for Our Teams? (Sarah Baca)**: https://www.agilealliance.org/resources/experience-reports/how-do-we-know-if-a-scrum-master-is-good-enough-for-our-teams/
+
+**Planning Poker (352 Dev Ops)**: https://www.agilealliance.org/glossary/poker/#q=~(infinite~false~filters~(postType~(~'page~'post~'aa_book~'aa_event_session~'aa_experience_report~'aa_glossary~'aa_research_paper~'aa_video)~tags~(~'planning*20poker))~searchTerm~'~sort~false~sortDirection~'asc~page~1)
+
+**Sprint Planning (Kent McDonald)**: https://www.agilealliance.org/glossary/sprint-planning/#q=~(infinite~false~filters~(postType~(~'page~'post~'aa_book~'aa_event_session~'aa_experience_report~'aa_glossary~'aa_research_paper~'aa_video)~tags~(~'sprint*20planning))~searchTerm~'~sort~false~sortDirection~'asc~page~1)
+
+**Iteration (352 Dev Ops)**: https://www.agilealliance.org/glossary/iteration/#q=~(infinite~false~filters~(postType~(~'page~'post~'aa_book~'aa_event_session~'aa_experience_report~'aa_glossary~'aa_research_paper~'aa_video)~tags~(~'iteration))~searchTerm~'~sort~false~sortDirection~'asc~page~1)
