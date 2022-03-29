@@ -111,7 +111,7 @@ Se analizan los métodos de trabajo empleados por el equipo.
 **LEY DE PARKINSON**: el trabajo (el alcance y el coste) tiende a expandirse hasta ocupar todo el tiempo disponible.
 
 # **Diagrama conceptual**
-**Utiliza alguna heramienta que te permita definir un gráfico con diseño conceptual draw.io, umlet, Sube la imagen al repositorio y enlazala en la wiki**
+![image](https://user-images.githubusercontent.com/101209808/160657674-2e56292c-6c69-42e2-8fa1-47e7039f8fbb.png)
 
 # **Preguntas de comprensión**
 
