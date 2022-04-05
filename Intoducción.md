@@ -1,6 +1,56 @@
 # Resumen de contenidos 
 
 
+La gestión ágil surgió como antítesis a la gestión de proyectos predictiva, ya que esta, se estaba quedando atrás en comparación a los productos que se fabrican hoy en día.
+
+En esta se incluye el descubrimiento de mejores métodos para desarrollar software en el que se tiene en cuenta a los individuos, así como a su interacción, al software que funciona, a la colaboración con el cliente y a la respuesta al cambio, entre otros aspectos.
+
+
+Los 12 principios del manifiesto ágil son:
+
+1. Satisfacer al cliente.
+2. Requisitos cambiantes.
+3. Entregar con frecuencia software que funcione.
+4. Personal debe trabajar junto.
+5. Individuos motivados.
+6. Conversación cara a cara.
+7. Software que funcione, principal medida del progreso.
+8. Procesos ágiles.
+9. Atención continua.
+10. Simplicidad.
+11. Equipos autoorganizados.
+12. Equipo reflexiona sobre la forma de ser más efectivo y ajusta su conducta en consecuencia.
+
+
+
+Esta forma de trabajo en equipos autoorganizados se parece mucho al avance en formación de los jugadores de rugby, a partir de ahí surge dicho término.
+
+DESMONTANDO LA GESTIÓN DE PROYECTOS
+
+1. Desarrollo
+
+El desarrollo puede darse de forma completa (la descripción de lo que se desea está completa al inicio del proyecto) o incremental (la descripción no está disponible al inicio).
+
+2. Trabajo
+
+El trabajo puede ser secuencial (una fase comienza cuando se termina la anterior) o concurrente (solapar las fases).
+
+3. Conocimiento
+
+El conocimiento puede estar en los procesos (explícito) o en las personas (tácito).
+
+
+
+
+La ingeniería secuencial tiene como objetivo ofrecer resultados predecibles.
+
+GESTION EVOLUTIVA: INGENIERÍA CONCURRENTE Y AGILIDAD
+
+La gestión evolutiva tiene como objetivo entregar lo antes posible un producto mínimo viable, e incrementar su valor de forma continua.
+
+
+
+Si el foco está puesto en el proceso no se está haciendo agilidad. Cuando se alcanza un flujo de avance iterativo, se puede intentar ir más allá.
 
 
 
